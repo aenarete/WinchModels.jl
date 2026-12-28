@@ -1,5 +1,10 @@
 ## Changelog
 
+### Unreleased
+#### Added
+- support for Julia 1.14, also for the optimized build, the juliaup channel `1.14+opt`: `bin/install` accepts it,
+  `Manifest-v1.14.toml.default` is its default manifest, and CI tests it on Ubuntu, with its release candidate until 1.14.0 is out.
+
 ### WinchModels v0.3.15 - 2026-12-28
 #### Changed
 - `[compat]` accepts KiteUtils 0.15

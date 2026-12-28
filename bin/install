@@ -15,11 +15,11 @@ fi
 
 echo "Detected Julia version: $julia_version (major: $julia_major)"
 
-if [[ $julia_major != "1.12" ]] && [[ $julia_major != "1.13" ]]; then
-    echo "Error: Julia $julia_major is not supported. Only Julia 1.12 and 1.13 are supported."
+if [[ $julia_major != "1.12" ]] && [[ $julia_major != "1.13" ]] && [[ $julia_major != "1.14" ]]; then
+    echo "Error: Julia $julia_major is not supported. Only Julia 1.12, 1.13 and 1.14 are supported."
     echo "You can install a supported Julia version with the following commands:"
-    echo "juliaup add 1.12"
-    echo "juliaup default 1.12"
+    echo "juliaup add 1.13"
+    echo "juliaup default 1.13"
     exit 1
 fi
 
