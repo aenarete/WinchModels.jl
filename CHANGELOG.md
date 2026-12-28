@@ -1,5 +1,9 @@
 ## Changelog
 
+### WinchModels v0.3.15 - 2026-12-28
+#### Changed
+- `[compat]` accepts KiteUtils 0.15
+
 ### WinchModels v0.3.14 - 2026-11-14
 #### Changed
 - `[compat]` accepts KiteUtils 0.14
