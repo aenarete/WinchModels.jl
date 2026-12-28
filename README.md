@@ -20,7 +20,7 @@ with a set_torque, only with a set_speed which is equal to the synchronous speed
 [Torque controlled winch](docs/winch.md).  
 
 ## Installation
-First, install Julia 1.12 or 1.13. Then launch Julia and install this package using the package manager.
+First, install Julia 1.12, 1.13 or 1.14. The optimized build of Julia 1.14, the juliaup channel `1.14+opt`, is supported, too. Then launch Julia and install this package using the package manager.
 ```julia
 using Pkg
 pkg"add WinchModels"
