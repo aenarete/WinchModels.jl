@@ -29,9 +29,6 @@ jobs:
           - os: windows-latest
             arch: x64
             version: '1.13'
-          - os: macOS-latest
-            arch: aarch64
-            version: '1.13'
     steps:
       - uses: actions/checkout@v7
       - uses: julia-actions/setup-julia@v3
